@@ -1,0 +1,168 @@
+/* Home Page Styles */
+.page-Home {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+/* Header Section */
+.page-Home__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--spacing) * 4) calc(var(--spacing) * 20);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+/* Hero Section with Background Image */
+.page-Home__hero {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: calc(var(--spacing) * 20) calc(var(--spacing) * 20);
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.page-Home__hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.page-Home__hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+.page-Home__hero h1 {
+  color: white;
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: calc(var(--spacing) * 8);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Service Tabs with Icons */
+.service-tabs-with-icons {
+  display: flex;
+  gap: calc(var(--spacing) * 8);
+  margin-bottom: calc(var(--spacing) * 8);
+}
+
+.service-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.service-tab:hover {
+  opacity: 0.8;
+}
+
+.service-tab span {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Search Bar */
+.page-Home__hero .ds-search {
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Reservations Section */
+.page-Home__reservations {
+  padding: calc(var(--spacing) * 10) calc(var(--spacing) * 20);
+}
+
+.reservations-scroll {
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+  overflow-x: auto;
+  padding-bottom: calc(var(--spacing) * 2);
+}
+
+.reservations-scroll .ds-reservation-card {
+  flex-shrink: 0;
+}
+
+/* Stay in Seoul Section */
+.page-Home__stay-in-seoul {
+  padding: calc(var(--spacing) * 10) calc(var(--spacing) * 20);
+}
+
+.page-Home__stay-in-seoul h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: calc(var(--spacing) * 6);
+}
+
+.page-Home__stay-in-seoul .ds-tag {
+  margin-bottom: calc(var(--spacing) * 6);
+}
+
+.stay-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(var(--spacing) * 6);
+  margin-top: calc(var(--spacing) * 6);
+}
+
+.stay-cards-grid .ds-stay-card {
+  width: 100%;
+}
+
+/* Inspiration Section */
+.page-Home__inspiration {
+  padding: calc(var(--spacing) * 10) calc(var(--spacing) * 12);
+  background: var(--color-surface);
+}
+
+.page-Home__inspiration h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: calc(var(--spacing) * 6);
+}
+
+.page-Home__inspiration .ds-tabs {
+  margin-bottom: calc(var(--spacing) * 6);
+}
+
+.page-Home__inspiration p {
+  margin-bottom: calc(var(--spacing) * 6);
+  line-height: 1.6;
+}
+
+/* Footer Section */
+.page-Home__footer {
+  padding: calc(var(--spacing) * 10) calc(var(--spacing) * 12);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.page-Home__footer .ds-link {
+  display: block;
+  margin-bottom: calc(var(--spacing) * 6);
+}
+
+.page-Home__footer p {
+  margin-top: calc(var(--spacing) * 6);
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}

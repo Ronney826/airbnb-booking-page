@@ -1,0 +1,12 @@
+/* AirbnbLogo — static brand asset, no interactive tokens needed */
+.ds-airbnb-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-airbnb-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+}

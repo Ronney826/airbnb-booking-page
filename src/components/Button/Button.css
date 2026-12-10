@@ -1,0 +1,155 @@
+/* Button — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+  background: var(--color-surface);
+  color: var(--color-text);
+  transition: background var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard);
+  cursor: pointer;
+}
+
+/* ── Primary ── */
+.ds-button--primary {
+  background-image: var(--gradient-primary-buttons-6);
+  color: var(--color-on-primary);
+}
+
+.ds-button--primary.ds-button--full {
+  background-image: var(--gradient-primary-buttons-5);
+  width: 100%;
+  padding: calc(var(--spacing) * 3.5) calc(var(--spacing) * 4);
+  font-size: var(--text-type-body-copy-16pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+}
+
+.ds-button--primary.ds-button--s {
+  background-image: var(--gradient-primary-buttons-6);
+  font-size: var(--text-type-body-copy-13pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-13pt-semibold);
+}
+
+.ds-button--primary:hover:not(:disabled):not([data-loading]) {
+  background-image: var(--gradient-primary-buttons-1);
+}
+
+.ds-button--primary.ds-button--s:hover:not(:disabled):not([data-loading]) {
+  background-image: var(--gradient-primary-buttons-2);
+}
+
+.ds-button--primary:active:not(:disabled):not([data-loading]) {
+  background-image: var(--gradient-primary-buttons-3);
+}
+
+.ds-button--primary.ds-button--s:active:not(:disabled):not([data-loading]) {
+  background-image: var(--gradient-primary-buttons-4);
+}
+
+.ds-button--primary:focus-visible {
+  background-image: var(--gradient-primary-buttons-5);
+  border: 2px solid var(--color-neutral-04);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  width: calc(var(--spacing) * 132);
+  height: calc(var(--spacing) * 13.75);
+}
+
+.ds-button--primary.ds-button--s:focus-visible {
+  background-image: var(--gradient-primary-buttons-6);
+  border: 2px solid var(--color-neutral-04);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  width: calc(var(--spacing) * 24.75);
+  height: calc(var(--spacing) * 14);
+}
+
+/* ── Secondary ── */
+.ds-button--secondary {
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.ds-button--secondary:hover:not(:disabled) {
+  background: var(--color-neutral-02);
+}
+
+.ds-button--secondary:active:not(:disabled) {
+  background: var(--color-neutral-03);
+}
+
+/* ── Outline ── */
+.ds-button--outline {
+  background: transparent;
+  border-color: var(--color-border-strong);
+  color: var(--color-text);
+}
+
+.ds-button--outline:hover:not(:disabled) {
+  background: var(--color-neutral-01);
+}
+
+.ds-button--outline:active:not(:disabled) {
+  background: var(--color-neutral-02);
+}
+
+/* ── Tertiary ── */
+.ds-button--tertiary {
+  background: transparent;
+  border-color: transparent;
+  color: var(--color-text);
+}
+
+.ds-button--tertiary:hover:not(:disabled) {
+  background: var(--color-neutral-01);
+}
+
+.ds-button--tertiary:active:not(:disabled) {
+  background: var(--color-neutral-02);
+}
+
+/* ── Sizes ── */
+.ds-button--l { min-height: calc(var(--spacing) * 10); }
+.ds-button--m { min-height: calc(var(--spacing) * 8); }
+.ds-button--s { min-height: calc(var(--spacing) * 7); }
+.ds-button--full { min-height: calc(var(--spacing) * 11.75); }
+
+/* ── Focus (all variants) ── */
+.ds-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ── Disabled ── */
+.ds-button:disabled,
+.ds-button[aria-disabled="true"],
+.ds-button[data-loading] {
+  background: var(--color-border);
+  background-image: none;
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+  border-color: transparent;
+}
+
+/* ── Loading ── */
+.ds-button--loading {
+  pointer-events: none;
+}
+
+.ds-button__loading {
+  display: block;
+  animation: ds-button-loading-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes ds-button-loading-pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}

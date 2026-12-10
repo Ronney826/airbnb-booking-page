@@ -1,0 +1,7 @@
+/* ServiceIcon — semantic/layout tokens only. No primitive references (G1). */
+.ds-service-icon {
+  width: calc(var(--spacing) * 12);
+  height: calc(var(--spacing) * 12);
+  object-fit: contain;
+  display: block;
+}

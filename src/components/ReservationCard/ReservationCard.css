@@ -1,0 +1,73 @@
+/* ReservationCard — semantic/layout tokens only. No primitive references (G1). */
+.ds-reservation-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 6);
+  width: calc(var(--spacing) * 90.25);
+  padding: calc(var(--spacing) * 6);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  font-family: var(--font-sans);
+}
+
+.ds-reservation-card__title {
+  margin: 0;
+  font-size: var(--text-type-body-copy-18pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  color: var(--color-text);
+  line-height: 1;
+  width: 100%;
+}
+
+.ds-reservation-card__content {
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+  align-items: flex-start;
+  width: 100%;
+}
+
+.ds-reservation-card__image {
+  width: calc(var(--spacing) * 27);
+  height: calc(var(--spacing) * 18);
+  background: var(--color-border);
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+}
+
+.ds-reservation-card__details {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+}
+
+.ds-reservation-card__status {
+  margin: 0;
+  font-size: var(--text-type-body-copy-12pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-12pt-semibold);
+  color: var(--color-danger);
+  line-height: 1;
+}
+
+.ds-reservation-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+  color: var(--color-text);
+}
+
+.ds-reservation-card__property-name {
+  margin: 0;
+  font-size: var(--text-type-body-copy-16pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  line-height: 1;
+}
+
+.ds-reservation-card__code {
+  margin: 0;
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+  line-height: 1;
+}
