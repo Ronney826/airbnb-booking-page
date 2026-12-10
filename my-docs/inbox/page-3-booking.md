@@ -26,7 +26,7 @@ This page is a demo. Nothing is really booked or paid, and no card details are a
 
 **Booking Confirmation**
 
-1. Header: logo picture (airbnb-logo-belo.png)on the left. On the right: link "Become a Host",  a profile icon button · my-assets/icons/Button icon Profile.svg , a menu icon button · my-assets/icons/Button icon Menu.svg  , a search icon button · my-assets/icons/Button icon Search.svg  ,  a redirect icon button · my-assets/icons/Button icon Redirect.svg  ,a previous button · my-assets/icons/Button icon Previous.svg  ,a next icon button · my-assets/icons/Button icon Next.svg 
+1. Header: logo picture (airbnb-logo-belo.png)on the left. On the right: link "Become a Host",  a profile icon button · my-assets/icons/Button-icon-Profile.svg , a menu icon button · my-assets/icons/Button-icon-Menu.svg  , a search icon button · my-assets/icons/Button-icon-Search.svg  ,  a redirect icon button · my-assets/icons/Button-icon-Redirect.svg  ,a previous button · my-assets/icons/Button-icon-Previous.svg  ,a next icon button · my-assets/icons/Button-icon-Next.svg
 2. Title row: a round back button with an arrow, big title "Confirm and pay"  
 3. Step 1 box (left column, open): title "1. Choose when to pay", 3 choices with a round radio button each, button "Next"  
 4. Step 2 box (left column, closed): title "2. Add a payment method"  
@@ -44,12 +44,12 @@ Logo picture :
 
 Header icon button :
 
-- Profile icon button · my-assets/icons/Button icon Profile.svg
-- Menu icon button · my-assets/icons/Button icon Menu.svg
-- Search icon button · my-assets/icons/Button icon Search.svg
-- Redirect icon button · my-assets/icons/Button icon Redirect.svg
-- Rrevious button · my-assets/icons/Button icon Previous.svg
-- Next icon button · my-assets/icons/Button icon Next.svg
+- Profile icon button · my-assets/icons/Button-icon-Profile.svg
+- Menu icon button · my-assets/icons/Button-icon-Menu.svg
+- Search icon button · my-assets/icons/Button-icon-Search.svg
+- Redirect icon button · my-assets/icons/Button-icon-Redirect.svg
+- Rrevious button · my-assets/icons/Button-icon-Previous.svg
+- Next icon button · my-assets/icons/Button-icon-Next.svg
 
 Choices in Step 1 (title · small text):
 

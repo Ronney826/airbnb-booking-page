@@ -26,7 +26,7 @@ Part 4 is not in Figma. Figma shows what a thing looks like, not what it does, s
 
 **Home**
 
-1. Header: logo picture (airbnb-logo-belo.png)on the left. On the right: link "Become a Host",  a profile icon button · my-assets/icons/Button icon Profile.svg , a menu icon button · my-assets/icons/Button icon Menu.svg  , a search icon button · my-assets/icons/Button icon Search.svg  ,  a redirect icon button · my-assets/icons/Button icon Redirect.svg  ,a previous button · my-assets/icons/Button icon Previous.svg  ,a next icon button · my-assets/icons/Button icon Next.svg
+1. Header: logo picture (airbnb-logo-belo.png)on the left. On the right: link "Become a Host",  a profile icon button · my-assets/icons/Button-icon-Profile.svg , a menu icon button · my-assets/icons/Button-icon-Menu.svg  , a search icon button · my-assets/icons/Button-icon-Search.svg  ,  a redirect icon button · my-assets/icons/Button-icon-Redirect.svg  ,a previous button · my-assets/icons/Button-icon-Previous.svg  ,a next icon button · my-assets/icons/Button-icon-Next.svg
 2. Hero: background photo (background pic.png), big title "Start Your Trip with Airbnb". 5 service tabs with icons "All" (selected), "Homes", "Hotels", "Experience", "Services",in the same row. a search bar with 4 fields "Where" / "Search destinations", "Check-in" / "Add dates", "Check-out" / "Add dates", "Who" / "Add guests", and a round search button acros the whole row
 3. Your reservations: 4 reservation cards in one row. Each card: title "Your reservation", a picture, status "CANCELED", stay name, "Reservation code:" and the code  
 4. Stay in Seoul: title "Stay in Seoul", 4 chips "Hotels" (selected), "Motel", "Guesthouse", "Resort".12 stay cards in 3 rows of 4 (picture, heart, picture dots, place, area, dates, price, rating)  
@@ -40,12 +40,12 @@ Logo picture :
 
 Header icon button :
 
-- Profile icon button · my-assets/icons/Button icon Profile.svg
-- Menu icon button · my-assets/icons/Button icon Menu.svg
-- Search icon button · my-assets/icons/Button icon Search.svg
-- Redirect icon button · my-assets/icons/Button icon Redirect.svg
-- Rrevious button · my-assets/icons/Button icon Previous.svg
-- Next icon button · my-assets/icons/Button icon Next.svg
+- Profile icon button · my-assets/icons/Button-icon-Profile.svg
+- Menu icon button · my-assets/icons/Button-icon-Menu.svg
+- Search icon button · my-assets/icons/Button-icon-Search.svg
+- Redirect icon button · my-assets/icons/Button-icon-Redirect.svg
+- Rrevious button · my-assets/icons/Button-icon-Previous.svg
+- Next icon button · my-assets/icons/Button-icon-Next.svg
 
 Service tabs with icons :
 
@@ -57,11 +57,11 @@ Service tabs with icons :
 
 Hero background photo :
 
-- background pic.png
+- background-pic.png
 
 Stay cards (the Figma shows the same placeholder stay 12 times):
 
-- Groveland, California · Yosemite National Park · Oct 23 \- 28 · \$289 night · rating 4.91 · picture background pic.png
+- Groveland, California · Yosemite National Park · Oct 23 \- 28 · \$289 night · rating 4.91 · picture background-pic.png
 
 Reservation cards (the Figma shows the same placeholder reservation 4 times):
 

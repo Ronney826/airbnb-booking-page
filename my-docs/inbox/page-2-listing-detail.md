@@ -26,7 +26,7 @@ The Figma frame holds a real host name, an Instagram name and a licence number. 
 
 **Listing Detail**
 
-1. Header: logo picture (airbnb-logo-belo.png)on the left side of the row. In the middle of the row, a search pill with "Anywhere", "Any week", "Add guests" and a round search button. On the right sdie of the row: a profile icon button · my-assets/icons/Button icon Profile.svg , a menu icon button · my-assets/icons/Button icon Menu.svg  , a search icon button · my-assets/icons/Button icon Search.svg  ,  a redirect icon button · my-assets/icons/Button icon Redirect.svg  ,a previous button · my-assets/icons/Button icon Previous.svg  ,a next icon button · my-assets/icons/Button icon Next.svg. 
+1. Header: logo picture (airbnb-logo-belo.png)on the left side of the row. In the middle of the row, a search pill with "Anywhere", "Any week", "Add guests" and a round search button. On the right sdie of the row: a profile icon button · my-assets/icons/Button-icon-Profile.svg , a menu icon button · my-assets/icons/Button-icon-Menu.svg  , a search icon button · my-assets/icons/Button-icon-Search.svg  ,  a redirect icon button · my-assets/icons/Button-icon-Redirect.svg  ,a previous button · my-assets/icons/Button-icon-Previous.svg  ,a next icon button · my-assets/icons/Button-icon-Next.svg
 2. Title row: stay title "Kalani’s guesthouse TAHAA". On the right: button "Share" with a share icon, button "Save" with a heart icon  
 3. Photos: 1 big picture on the left (big pic.png) and 4 small pictures (small pic 1.png , small pic 2.png , small pic 3.png , small pic 4.png) in 2 rows of 2 on the right, button "View all photos" on the last picture  
 4. Summary: title "Entire home in Gangneung-si, South Korea", small text "4 guests · 2 bedrooms · 2 beds · 2 bathrooms"  
@@ -47,19 +47,19 @@ Logo picture :
 
 Header icon button :
 
-- Profile icon button · my-assets/icons/Button icon Profile.svg
-- Menu icon button · my-assets/icons/Button icon Menu.svg
-- Search icon button · my-assets/icons/Button icon Search.svg
-- Redirect icon button · my-assets/icons/Button icon Redirect.svg
-- Rrevious button · my-assets/icons/Button icon Previous.svg
-- Next icon button · my-assets/icons/Button icon Next.svg
+- Profile icon button · my-assets/icons/Button-icon-Profile.svg
+- Menu icon button · my-assets/icons/Button-icon-Menu.svg
+- Search icon button · my-assets/icons/Button-icon-Search.svg
+- Redirect icon button · my-assets/icons/Button-icon-Redirect.svg
+- Rrevious button · my-assets/icons/Button-icon-Previous.svg
+- Next icon button · my-assets/icons/Button-icon-Next.svg
 
 Photo :
 
-- small pic 1.png
-- small pic 2.png
-- small pic 3.png
-- small pic 4.png
+- small-pic-1.png
+- small-pic-2.png
+- small-pic-3.png
+- small-pic-4.png
 
 Highlights (title · text · picture):
 
