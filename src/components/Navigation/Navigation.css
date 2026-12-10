@@ -36,7 +36,7 @@
   border: var(--border-width-thin) solid var(--color-neutral-02);
   border-radius: calc(var(--spacing) * 125);
   background: var(--color-bg);
-  box-shadow: 0 calc(var(--spacing) * 1) calc(var(--spacing) * 0.5) 0 rgba(0, 0, 0, 0.04);
+  box-shadow: 0 calc(var(--spacing) * 1) calc(var(--spacing) * 0.5) 0 var(--color-neutral-02);
 }
 
 .ds-navigation__dropdown-item {

@@ -54,7 +54,9 @@ export default function BookingPage() {
                   onChange={(e) => setSelectedPayment(e.target.value)}
                 />
                 <div className="payment-option__content">
-                  <Text variant="body" as="p" className="payment-option__title">Pay £340.91 now</Text>
+                  <div className="payment-option__title">
+                    <Text variant="body" as="p">Pay £340.91 now</Text>
+                  </div>
                 </div>
               </label>
               <label className={`payment-option ${selectedPayment === 'later' ? 'payment-option--selected' : ''}`}>
@@ -66,7 +68,9 @@ export default function BookingPage() {
                   onChange={(e) => setSelectedPayment(e.target.value)}
                 />
                 <div className="payment-option__content">
-                  <Text variant="body" as="p" className="payment-option__title">Pay £0 now · £340.91 charged on 13 Jan 2027. No extra fees.</Text>
+                  <div className="payment-option__title">
+                    <Text variant="body" as="p">Pay £0 now · £340.91 charged on 13 Jan 2027. No extra fees.</Text>
+                  </div>
                   <Link href="#" className="payment-option__link">More info</Link>
                 </div>
               </label>
@@ -79,7 +83,9 @@ export default function BookingPage() {
                   onChange={(e) => setSelectedPayment(e.target.value)}
                 />
                 <div className="payment-option__content">
-                  <Text variant="body" as="p" className="payment-option__title">Pay in 3 payments with Klarna · 3 payments of £113.63 each (0% APR). 18+, T&C apply, Credit subject to status.</Text>
+                  <div className="payment-option__title">
+                    <Text variant="body" as="p">Pay in 3 payments with Klarna · 3 payments of £113.63 each (0% APR). 18+, T&C apply, Credit subject to status.</Text>
+                  </div>
                   <Link href="#" className="payment-option__link">More info</Link>
                 </div>
               </label>
@@ -109,19 +115,21 @@ export default function BookingPage() {
                 <span>⭐</span>
                 <Text variant="body" as="span">4.98 (487)</Text>
               </div>
-              <Text variant="body" as="p" className="summary-card__label">Guest favourite</Text>
+              <div className="summary-card__label">
+                <Text variant="body" as="p">Guest favourite</Text>
+              </div>
               <div className="summary-card__cancellation">
                 <Text variant="body" as="p">Free cancellation</Text>
                 <Text variant="body" as="p">Cancel before 21 January for a full refund. <Link href="#">Full policy</Link></Text>
               </div>
               <div className="summary-card__details">
                 <div className="summary-card__detail-row">
-                  <Text variant="body" as="span" className="detail-label">Dates</Text>
+                  <span className="detail-label"><Text variant="body" as="span">Dates</Text></span>
                   <Text variant="body" as="span">22–24 Jan 2027</Text>
                   <Button variant="secondary" size="s">Change</Button>
                 </div>
                 <div className="summary-card__detail-row">
-                  <Text variant="body" as="span" className="detail-label">Guests</Text>
+                  <span className="detail-label"><Text variant="body" as="span">Guests</Text></span>
                   <Text variant="body" as="span">1 adult</Text>
                   <Button variant="secondary" size="s">Change</Button>
                 </div>
